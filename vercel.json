@@ -124,6 +124,31 @@
       "source": "/thank-you/",
       "destination": "https://bluebest.com/",
       "statusCode": 301
+    },
+    {
+      "source": "/about-us",
+      "destination": "https://bluebest.com/about-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us/",
+      "destination": "https://bluebest.com/about-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us",
+      "destination": "https://bluebest.com/contact/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "https://bluebest.com/contact/",
+      "statusCode": 301
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "https://bluebest.com/",
+      "statusCode": 301
     }
   ],
   "rewrites": [
